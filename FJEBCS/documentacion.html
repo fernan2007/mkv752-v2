@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Documentación</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: white;
+      color: black;
+      padding: 40px;
+      line-height: 1.6;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    p {
+      max-width: 800px;
+      margin: 10px auto;
+    }
+
+    a {
+      display: block;
+      margin-top: 30px;
+      text-align: center;
+      color: black;
+      text-decoration: underline;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Documentación del Proyecto</h1>
+
+  <p>
+Bachillerato Internacional
+
+ Exploración
+ Informática NM
+Sistema de análisis de ventas para cafeterías
+
+ ID: mkv752
+ Convocatoria: Mayo 2026
+ Cómputo de palabras: 1668
+
+
+
+
+
+
+
+
+
+
+
+
+
+Escenario e investigación del cliente
+Quien encarga este trabajo dirige varias cafeterías repartidas ya en cuatro sitios con mucho movimiento: cerca de facultades, también junto a centros médicos. Aunque ahora todo está bajo control, piensa abrir más espacios pronto, así que busca un sistema capaz de adaptarse cuando aumente la operación. El objetivo no es solo resolver hoy, sino mantenerse funcionando sin problemas incluso después.
+Al comenzar la reunión, el cliente mencionó que tiene un sistema POS para anotar sus movimientos comerciales, así que posee registros digitales de venta. Aun así, esa información no sirve aún para estudiar comportamientos, porque la herramienta solo cumple funciones básicas de control diario. No muestra con claridad cuáles artículos triunfan, cuándo llegan los picos de actividad ni cómo evolucionan las preferencias del público.
+En la charla, el cliente dijo querer entender tres cosas clave: cuáles artículos salen más rápido, en qué momentos llega más gente y qué jornadas son las más activas. Además mencionó que la respuesta tendría que funcionar sin complicaciones, resultar clara incluso para quienes no saben mucho de tecnología, poder usarse al instante y no depender todo el tiempo de una señal online.
+Lo que complica las cosas no es tener pocos datos, sino no contar con algo que los convierta en pistas claras al decidir. Surgió entonces la idea de crear un programa para computadora usando Python, donde funcionara una base de datos pequeña con SQLite y una pantalla sencilla hecha en Tkinter. Esta app serviría para anotar artículos y compras, revisar resúmenes cuando haga falta, además sugerir ciertas acciones sin pedirlas uno por uno.
+En la primera charla con el cliente, mencionó que el sistema necesita revisar las ventas según el producto, la hora y el día. Aunque trabaje solo, debe dar sugerencias claras. Pese a todo, ha de operar sin internet siempre. Más aún, se pidió que sea algo básico, lejos de ser un panel complicado. Como prueba, al final del informe puede añadirse ese detalle: quizás una imagen de texto, un resumen corto de lo hablado o incluso un fragmento escrito de la conversación.
+
+Justificación del producto
+La solución planteada consiste en una aplicación de escritorio desarrollada con Python, una opción que se alinea estrechamente con las necesidades del cliente, destacando por su sencillez, acceso rápido y bajo mantenimiento. Al tratarse de una aplicación local, se elimina la necesidad de servidores externos o conexión a internet, lo cual resulta especialmente adecuado para el entorno operativo del negocio.
+Para la interfaz gráfica se optó por Tkinter, ya que permite diseñar una estructura intuitiva y funcional con formularios, botones y generación de informes, todo sin depender de bibliotecas externas. En cuanto al almacenamiento, se seleccionó SQLite por su ligereza, fiabilidad y capacidad suficiente para proyectos de pequeño y mediano tamaño, garantizando la persistencia de datos sin introducir complejidad técnica innecesaria.
+Esta propuesta se justifica plenamente al abordar una necesidad real: transformar los registros de ventas en información útil y práctica. A través de reportes detallados por producto, hora y día, junto con sugerencias automatizadas, el sistema facilita decisiones estratégicas en gestión de inventario, campañas promocionales y planificación operativa, aportando así un valor tangible y directo al funcionamiento del negocio.
+
+
+Criterios de éxito
+1.  	El sistema debe permitir registrar productos en una base de datos local.
+2.  	El sistema debe permitir registrar ventas con producto, cantidad, precio unitario y fecha/hora.
+3.  	Los datos deben guardarse correctamente usando SQLite, incluso después de cerrar y volver a abrir la aplicación.
+4.  	El sistema debe generar un reporte de ventas por producto.
+5.  	El sistema debe generar un reporte de ventas por hora.
+6.  	El sistema debe generar un reporte de ventas por día de la semana.
+7.  	El sistema debe producir recomendaciones automáticas basadas en los datos registrados.
+8.  	La interfaz debe ser clara, rápida de usar y comprensible para el cliente.
+9.  	El sistema debe funcionar sin conexión a internet.
+10.  La estructura del programa debe permitir futuras ampliaciones, como múltiples locales o predicción de demanda.
+Registro de tareas
+Fecha
+Tarea
+Descripción
+Estado
+Noviembre 12, 2025
+Identificación del problema
+Análisis de la necesidad del cliente y del contexto del negocio.
+Completado
+Noviembre 13, 2025
+Consulta inicial
+Recopilación de requisitos funcionales y restricciones de uso.
+Completado
+Noviembre 17, 2025
+Diseño de la solución
+Definición de módulos, flujo de uso y estructura de la base de datos.
+Completado
+Diciembre 4, 2025
+Diseño de la base de datos
+Creación de tablas para productos, ventas y usuarios.
+Completado
+Diciembre 4, 2025
+Desarrollo de interfaz
+Implementación de pantallas de login, productos, ventas, reportes y recomendaciones.
+Completado
+Enero 18, 2026
+Implementación de validaciones
+Control de entradas inválidas, duplicados y formatos de fecha.
+Completado
+Enero 20, 2026
+Pruebas del sistema
+Verificación de funcionamiento con datos de ejemplo.
+Completado
+Enero 24, 2026
+Retroalimentación del cliente
+Revisión del prototipo y observaciones sobre facilidad de uso.
+Completado
+Febrero 7, 2026
+Mejoras finales
+Ajustes visuales y corrección de errores detectados.
+Completado
+
+
+Diseño de la solución
+El sistema se desarrolló como una aplicación de escritorio con una arquitectura modular. En su versión actualizada, el acceso comienza mediante una pantalla de inicio de sesión, lo que impide la entrada directa al entorno principal y establece una capa inicial de control de acceso. Tras autenticarse, el usuario ingresa a una interfaz principal que permite navegar de forma intuitiva entre las secciones de inicio, productos, registro de ventas, generación de reportes y recomendaciones.
+La base de datos incluye tablas dedicadas a usuarios, productos y transacciones. La tabla de productos registra el código y nombre de cada artículo; la de ventas almacena información sobre el producto adquirido, la cantidad, el precio por unidad y la fecha y hora de la operación; mientras que la tabla de usuarios gestiona la autenticación para acceder al programa. Esta organización garantiza una distinción clara entre los datos relacionados con la seguridad y los de operación.
+El proceso típico de uso consiste en: iniciar sesión, cargar el inventario disponible, registrar las ventas conforme se realizan, revisar reportes automatizados y obtener sugerencias basadas en el historial acumulado. Desde el punto de vista del usuario final, este flujo resulta sencillo, secuencial y bien adaptado a entornos donde se requiere agilidad y eficiencia.
+Plan de pruebas
+Prueba
+Entrada
+Resultado esperado
+Inicio de sesión válido
+Usuario y contraseña correctos
+El sistema abre la pantalla principal.
+Inicio de sesión inválido
+Usuario o contraseña incorrectos
+Se muestra un mensaje de error y no se permite el acceso.
+Agregar producto
+Nombre válido
+El producto queda registrado en la base de datos.
+Producto duplicado
+Mismo nombre ya existente
+Se muestra un mensaje de error.
+Registrar venta válida
+Producto, cantidad, precio y fecha correctos
+La venta se guarda correctamente.
+Cantidad inválida
+Texto, valor vacío o cero
+El sistema rechaza la entrada.
+Precio inválido
+Valor negativo o no numérico
+El sistema rechaza la entrada.
+Reporte por producto
+Ventas registradas
+Se muestra un resumen por producto.
+Reporte por hora
+Ventas registradas
+Se muestra un resumen por hora.
+Reporte por día
+Ventas registradas
+Se muestra un resumen por día de la semana.
+Generar recomendaciones
+Datos suficientes
+Se muestran sugerencias automáticas coherentes.
+Persistencia de datos
+Cerrar y abrir el sistema
+Los datos permanecen almacenados.
+
+
+Documentación técnica y fuentes
+Durante el proceso de desarrollo se implementaron principios como la programación modular, la validación de datos de entrada, las relaciones entre tablas y el manejo adecuado de excepciones. La arquitectura basada en clases posibilitó aislar la gestión de la base de datos, la interfaz de inicio de sesión y la lógica principal de la aplicación, lo que optimiza la estructura del código y simplifica su mantenimiento futuro.
+Como fuentes principales se consultaron la documentación oficial de Python, la documentación de Tkinter y los recursos técnicos oficiales de SQLite. En la versión definitiva será recomendable incorporar estas referencias con formato bibliográfico estandarizado.
+Evaluación frente a los criterios de éxito
+Criterio
+Nivel de cumplimiento
+Comentario
+Registrar productos
+Cumplido
+El sistema permite añadir productos y evita duplicados.
+Registrar ventas
+Cumplido
+La aplicación registra ventas con producto, cantidad, precio y fecha/hora.
+Guardar datos en SQLite
+Cumplido
+La información permanece almacenada al cerrar y reabrir el programa.
+Reportes por producto, hora y día
+Cumplido
+Las consultas SQL generan resúmenes claros para cada criterio.
+Recomendaciones automáticas
+Cumplido
+El sistema produce sugerencias simples a partir de patrones de venta.
+Interfaz clara y rápida
+Cumplido en gran medida
+La versión mejorada incorpora login, navegación lateral y acciones directas.
+Funcionamiento sin internet
+Cumplido
+Todo el sistema opera localmente.
+Potencial de ampliación
+Cumplido parcialmente
+La estructura lo permite, aunque esas funciones aún no están implementadas.
+
+
+Retroalimentación del cliente
+Según las primeras impresiones, al cliente le llamó especialmente la atención lo sencillo del sistema y la facilidad para acceder rápidamente a información relevante. Asimismo, destacó la importancia de conservar una interfaz limpia y una navegación intuitiva, evitando trámites superfluos.
+Para reforzar este apartado en la versión definitiva, sería conveniente incorporar pruebas concretas de dicha retroalimentación, como una breve cita textual, una captura de pantalla de los comentarios o un cuadro que relacione las observaciones del cliente con las modificaciones derivadas.
+
+Recomendaciones futuras
+Como mejora futura, resultaría muy útil habilitar la administración de múltiples locales dentro de una misma base de datos, dado que el cliente tiene previsto expandir su operación. Esta funcionalidad facilitaría la comparación del rendimiento entre sucursales y permitiría generar informes más completos. Sería igualmente conveniente incorporar una importación automática de datos desde el sistema POS, con el fin de minimizar la entrada manual de información. Otras mejoras viables incluirían la posibilidad de exportar reportes a formatos externos, permitir la creación de nuevos usuarios y almacenar contraseñas cifradas en lugar de en texto claro. Por último, integrar un sistema de predicción de demanda incrementa significativamente el valor estratégico de la herramienta para el cliente.
+Conclusión
+En conjunto, el proyecto aborda una necesidad concreta del cliente ofreciendo una solución técnica, funcional y accesible. El sistema convierte los datos de ventas en información valiosa para la toma de decisiones, evidenciando una planificación cuidadosa, un desarrollo bien estructurado, plena funcionalidad y capacidad de expansión futura.
+
+  </p>
+
+  <a href="index.html">Volver a la portada</a>
+
+</body>
+</html>
